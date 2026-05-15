@@ -1,0 +1,24 @@
+tienda-api/
+├── config/
+│   └── database.php          ← Conexión MySQL
+├── auth/
+│   ├── login.php             ← POST: email, pass → devuelve JWT
+│   ├── register.php          ← POST: datos → crea usuario
+│   └── validate.php          ← Verifica token en cada request
+├── products/
+│   ├── list.php              ← GET: todos los productos
+│   ├── detail.php            ← GET: producto por ID
+│   └── create.php            ← POST: nuevo producto (admin)
+├── cart/
+│   ├── add.php               ← POST: agregar al carrito
+│   ├── get.php               ← GET: ver mi carrito
+│   └── remove.php            ← DELETE: quitar del carrito
+├── orders/
+│   └── create.php            ← POST: checkout
+└── .htaccess                 ← Rewrite para rutas limpias
+
+
+
+####librerias usadas
+- composer require vlucas/phpdotenv. #para variables de entorne
+- composer require firebase/php-jwt  #libreria de autenticación
